@@ -1,0 +1,6 @@
+{
+  "name": "Cielo Dental",
+  "description": "Clínica Dental de Alta Tecnología especializada en ortodoncia, implantes, blanqueamiento y urgencias 24/7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
